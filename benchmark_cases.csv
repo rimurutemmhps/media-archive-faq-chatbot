@@ -1,0 +1,21 @@
+test_id,group,question,expected_source_id
+T01,direct,Where can I search the photo collection?,FAQ-001
+T02,direct,Is it possible to upload videos to the archive?,FAQ-003
+T03,direct,What picture file types does the archive accept?,FAQ-004
+T04,direct,Does the archive have a filter for dates?,FAQ-007
+T05,direct,Does the collection include sound recordings?,FAQ-011
+T06,paraphrased,Where can I get a picture from the archive?,FAQ-002
+T07,paraphrased,Am I allowed to make money using an archive photograph?,FAQ-005
+T08,paraphrased,Where is the photographer's name shown?,FAQ-006
+T09,paraphrased,Can I bookmark media items for later?,FAQ-009
+T10,paraphrased,What information should I provide when referencing an archive item?,FAQ-012
+T11,noisy,How can I save a foto to my PC?,FAQ-002
+T12,noisy,How do I regster an acount?,FAQ-008
+T13,noisy,Where can I report wrong metadta?,FAQ-010
+T14,noisy,What img formats are suported?,FAQ-004
+T15,noisy,Can I serch by yer?,FAQ-007
+T16,unanswerable,What is the weather tomorrow?,NONE
+T17,unanswerable,Who won the football match yesterday?,NONE
+T18,unanswerable,Can you book a flight to London?,NONE
+T19,unanswerable,What is the current Bitcoin price?,NONE
+T20,unanswerable,How do I repair my car engine?,NONE
